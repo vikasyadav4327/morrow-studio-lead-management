@@ -6,6 +6,8 @@ A responsive service-business website and functional local lead-management workf
 
 *Independent, AI-assisted portfolio concept. The garden visual is an original AI-generated design visualization, not a completed customer project. No real business, customer, lead or commercial result is represented.*
 
+**Hosted demo option:** A separate, deployment-ready Render Free service reuses the real SQLite workflow with isolated, expiring fictional visitor sessions. See [hosted demo setup, safeguards and verification](hosted/README.md). The original local workflow is unchanged; no live deployment is claimed here.
+
 ## Business-oriented capabilities
 
 - Distinct landscape-studio visual direction, responsive navigation and service-specific calls to action.
