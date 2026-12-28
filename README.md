@@ -6,7 +6,9 @@ A responsive service-business website and functional local lead-management workf
 
 *Independent, AI-assisted portfolio concept. The garden visual is an original AI-generated design visualization, not a completed customer project. No real business, customer, lead or commercial result is represented.*
 
-**Hosted demo option:** A separate, deployment-ready Render Free service reuses the real SQLite workflow with isolated, expiring fictional visitor sessions. See [hosted demo setup, safeguards and verification](hosted/README.md). The original local workflow is unchanged; no live deployment is claimed here.
+**[Open the live demo](https://morrow-studio-lead-management.onrender.com/)** · [Open the demo inquiry workspace](https://morrow-studio-lead-management.onrender.com/admin)
+
+The live Render Free demo uses an actual Python/SQLite backend, with isolated, expiring fictional visitor sessions. The first visit after inactivity may take a minute to start. Sample records expire after 30 minutes and reset when the server restarts; do not enter personal information. No actual leads, appointments or outreach occur. The public HTTPS health, inquiry creation/update and two-session isolation were verified. See [hosted demo setup and safeguards](hosted/README.md). The original local workflow is unchanged.
 
 ## Business-oriented capabilities
 
