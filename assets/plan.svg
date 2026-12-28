@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620">
+ <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dad9cd" stroke-width="1"/></pattern><pattern id="pave" width="44" height="28" patternUnits="userSpaceOnUse"><rect width="44" height="28" fill="#d8c9b0"/><path d="M0 0H44V28H0Z M22 0V28" stroke="#b29c7e" fill="none"/></pattern></defs>
+ <rect width="800" height="620" fill="#f1efe6"/><rect x="56" y="58" width="690" height="502" fill="url(#grid)"/>
+ <g fill="none" stroke="#566550" stroke-width="2"><path d="M118 117H680V505H118Z" stroke-dasharray="5 5"/><path d="M132 129H665V491H132Z"/></g>
+ <rect x="132" y="131" width="160" height="130" fill="#c5c7af" stroke="#65745e" stroke-width="2"/>
+ <path d="M292 195H388V270Q388 308 454 340T592 417H665V490H588Q487 465 404 365Q344 296 320 262Z" fill="url(#pave)" stroke="#a58b68" stroke-width="2"/>
+ <path d="M292 132H665V396Q567 383 514 325Q458 264 402 248V195H292Z" fill="#b7c1a0" opacity=".82"/>
+ <path d="M132 261H315Q363 302 390 359Q444 447 571 490H132Z" fill="#9da983" opacity=".75"/>
+ <g stroke="#60734f" fill="#80956c">
+ <circle cx="500" cy="202" r="57"/><circle cx="580" cy="264" r="62"/><circle cx="626" cy="179" r="35"/>
+ <circle cx="194" cy="336" r="44"/><circle cx="264" cy="423" r="48"/><circle cx="390" cy="449" r="31"/>
+ </g>
+ <g fill="#d8d9b5" stroke="#73845e"><circle cx="328" cy="142" r="12"/><circle cx="362" cy="146" r="19"/><circle cx="400" cy="176" r="25"/><circle cx="438" cy="143" r="14"/><circle cx="151" cy="289" r="14"/><circle cx="215" cy="287" r="19"/><circle cx="298" cy="329" r="20"/><circle cx="153" cy="439" r="20"/><circle cx="183" cy="472" r="13"/><circle cx="454" cy="481" r="14"/></g>
+ <g fill="#314737" font-family="Georgia,serif" font-size="16"><text x="164" y="204">Studio</text><text x="430" y="113">Layered planting</text><text x="147" y="530">Enclosed garden</text><text x="512" y="471">Stone path</text></g>
+ <path d="M716 90l-12 36h24z" fill="#435844"/><text x="711" y="76" fill="#435844" font-size="13" font-family="sans-serif">N</text>
+ <g stroke="#435844" stroke-width="2"><path d="M585 535H665m-80-7v14m40-14v14m40-14v14"/></g><text x="585" y="558" fill="#435844" font-size="12" font-family="sans-serif">Concept only · not to scale</text>
+ </svg>
